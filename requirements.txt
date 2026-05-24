@@ -1,0 +1,17 @@
+flask
+flask-cors
+flask-socketio
+python-socketio
+tensorflow>=2.16.0
+opencv-python
+pandas
+numpy
+eventlet
+librosa
+pydub
+scipy
+scikit-learn
+matplotlib
+SpeechRecognition
+transformers
+requests
